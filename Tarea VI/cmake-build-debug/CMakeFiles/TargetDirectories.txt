@@ -1,0 +1,3 @@
+C:/Users/mynor/CLionProjects/Tarea VI/cmake-build-debug/CMakeFiles/Tarea_VI_.dir
+C:/Users/mynor/CLionProjects/Tarea VI/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/mynor/CLionProjects/Tarea VI/cmake-build-debug/CMakeFiles/rebuild_cache.dir
